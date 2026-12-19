@@ -1,0 +1,6 @@
+{
+  "name": "RozKharcha",
+  "description": "Roz ka kharcha tracker — daily totals, categories, and clear spending insights synced to the cloud.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
